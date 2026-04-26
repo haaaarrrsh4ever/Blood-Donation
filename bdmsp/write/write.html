@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+    <link rel="stylesheet" href="../write/write.css">
+</head>
+<body>
+
+     <div class="wrapper">
+        <div class="form-box Register">
+            <h2>Add Blood</h2>
+
+
+            <form id="addBloodForm" action="../write/write.php" method="post">
+                <div class="input-box">
+                    <span class="icon"><ion-icon name="bag-add"></ion-icon></span>
+                    <input type="text" required name="person" >
+                    <label>Hospital Name</label>
+                </div>
+
+                <div class="input-box">
+                    <span class="icon"><ion-icon name="blood-group"></ion-icon></span>
+                    <select name="blood-group">
+                        <option name="blood-group" value="">Blood Group</option>
+                        <option name="blood-group" value="A+">A+</option>
+                        <option name="blood-group" value="A-">A-</option>
+                        <option name="blood-group" value="B+">B+</option>
+                        <option name="blood-group" value="B-">B-</option>
+                        <option name="blood-group" value="AB+">AB+</option>
+                        <option name="blood-group" value="AB-">AB-</option>
+                        <option name="blood-group" value="O+">O+</option>
+                        <option name="blood-group" value="O-">O-</option>
+                      </select>
+                      
+                </div>
+            
+                <div class="input-box">
+                    <span class="icon"><ion-icon name="flame"></ion-icon></span>
+                    <input type="number" name="quantity" required>
+                    <label>Quantity</label>
+                </div>
+
+                <div class="input-box">
+                    <span class="icon"><ion-icon name="location"></ion-icon></span>
+                    <input type="location" name="location" required>
+                    <label>Location</label>
+                </div>
+
+                <div class="input-box">
+                    <span class="icon"><ion-icon name="lock-closed"></ion-icon></span>
+                    <input type="tel" name="helpline_number" required>
+                    <label>Helpline</label>
+                </div>
+
+                <div class="input-box">
+                    <span class="icon"><ion-icon name="lock-closed"></ion-icon></span>
+                    <input type="password" name="password" required>
+                    <label>Password</label>
+                </div>
+
+               
+
+
+
+                <button type="submit" class="btn">Save</button>
+
+            </form>
+        </div>
+     </div>
+
+
+
+     <script src="script.js"></script>
+     <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+     <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+</body>
+</html>
+
+
+<style>
+    body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: url(../image/szabo-viktor-_h57ooIvgZ0-unsplash.jpg) no-repeat;
+    background-size: cover;
+    background-position: center;
+    backdrop-filter: blur(8px);
+
+}
+
+.wrapper {
+    position: relative;
+    width: 450px;
+    height: 600px;
+    background: transparent;
+    border: 2px solid rgb(255, 255, 255, .5);
+    border-radius: 20px;
+    backdrop-filter: blur(20px);
+    box-shadow: 0 0 30px rgb(0, 0, 0, .5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+</style>

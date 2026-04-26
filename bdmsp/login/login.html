@@ -1,0 +1,96 @@
+
+<!DOCTYPE html>
+<html lang="en">
+    
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="../login/login.css">
+</head>
+<body>
+    <header>
+        <div class="logo"><h2> Blood<span> Donation</span></h2>
+        </div>
+        
+        <nav class="navigation">
+            <div class="nav1">
+            <a href="../user/index.html">HOME</a>
+            <a href="../register/register.html">DONOR REGISTRATION</a>               
+            <a href="../user/search.html">SEARCH BLOOD</a>
+            <a href="../user/about2.html">ABOUT</a>
+            </div>
+            <div>
+                <a href="../login/login.html"><button class="btlogin-popup ">Login</button></a>
+            </div>
+        </nav>
+
+    </header>
+
+     <div class="wrapper">
+        <div class="form-box login">
+            <h2>Login</h2>
+            <form action="login.php" method="post">
+            
+
+            
+                <div class="input-box">
+                    <span class="icon"><ion-icon name="mail"></ion-icon></span>
+                    <input type="email" id="email" class="form-control" name="email" required>
+                    <label>Email</label>
+                </div>
+
+
+              
+                <div class="input-box">
+                    <span class="icon"><ion-icon name="lock-closed"></ion-icon></span>
+                    <input type="password" id="password" class="form-control" name = "password" required>
+                    <label>Password</label>
+                </div>
+
+                
+                <div class="remeber-forget">
+                    <label><input type="checkbox">Remember me</label>
+                </div>
+
+               
+                <button type="submit"  value="submit" class="btn" name="login_user">login</button>
+                <div class="login-register">
+                    <p>Don't have an account? <a href="../register/register.html" class="register-link">Register</a></p>
+                </div>
+                
+                <div class="login-register">
+                    <p>Login as Admin?  <a href="../Alogin/alogin.html" class="register-link">Login</a></p>
+                </div>
+                
+            </form>
+        </div>
+     </div>
+
+
+
+     <script src="script.js"></script>
+     <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+     <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+</body>
+</html>
+</html>
+
+
+
+
+<style>
+    body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: url(../image/joanna-kosinska-LAaSoL0LrYs-unsplash.jpg) no-repeat;
+    background-size: cover;
+    background-position: center;
+    backdrop-filter: blur(8px);
+
+}
+</style>
+

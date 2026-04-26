@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+    <link rel="stylesheet" href="../aregister/aregister.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo"><h2> Blood<span> Donation</span></h2>
+        </div>
+        
+        <nav class="navigation">
+            <div class="nav1">      
+                <a href="../user/index.html">HOME</a>
+                <a href="../aregister/aregister.html">ADMIN REGISTRATION</a>               
+                <a href="../user/search.html">SEARCH BLOOD</a>
+                <a href="../user/about2.html">ABOUT</a>
+                
+            </div>
+            <div>
+                <a href="../Alogin/alogin.html"><button class="btlogin-popup ">Login</button></a>
+            </div>
+        </nav>
+
+    </header>
+
+     <div class="wrapper">
+        <div class="form-box Register">
+            <h2>Admin Register</h2>
+
+
+            <form action="../aregister/aregister.php" method="post">
+                <div class="input-box">
+                    <span class="icon"><ion-icon name="person"></ion-icon></span>
+                    <input type="text" required name="person" >
+                    <label>User Name</label>
+                </div>
+
+                <div class="input-box">
+                    <span class="icon"><ion-icon name="bag-add"></ion-icon></span>
+                    <input type="text" required name="hospital_name" >
+                    <label>Hospital Name</label>
+                </div>
+            
+                <div class="input-box">
+                    <span class="icon"><ion-icon name="mail"></ion-icon></span>
+                    <input type="email" name="email" required>
+                    <label>Email</label>
+                </div>
+
+
+                <div class="input-box">
+                    <span class="icon"><ion-icon name="lock-closed"></ion-icon></span>
+                    <input type="password" name="lock-closed" required>
+                    <label>Password</label>
+                </div>
+
+                <button type="submit" class="btn">Register</button>
+                <div class="login-register">
+                    <p>Already have an account? <a href="../Alogin/alogin.html" class="register-link">Login</a></p>
+                </div>
+            </form>
+        </div>
+     </div>
+
+
+
+     <script src="script.js"></script>
+     <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+     <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+</body>
+</html>
+
+
+<style>
+    body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: url(../image/dee-copper-and-wild-yf61jhXNmYo-unsplash.jpg) no-repeat;
+    background-size: cover;
+    background-position: center;
+    backdrop-filter: blur(8px);
+
+}
+
+
+
+</style>

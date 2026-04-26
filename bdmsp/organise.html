@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blood Donation Camp</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,200;0,300;0,500;0,700;0,800;1,400;1,600&display=swap');
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+            text-align: center;
+        }
+
+        body {
+            background-color: #fefefe;
+        }
+
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 80px;
+            padding: 20px 100px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 99;
+            background-image: linear-gradient(rgba(11, 11, 11, 0.2), rgba(0, 0, 0, 0.2));
+            backdrop-filter: blur(25px);
+        }
+
+        .logo {
+            color: #ffffff;
+            font-size: 36px;
+            font-weight: normal;
+        }
+
+        .logo h2 span {
+            color: rgba(233, 12, 12);
+        }
+
+        .navigation a {
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: 500;
+            margin-left: 20px;
+        }
+
+        .navigation a:hover {
+            text-decoration: underline;
+        }
+
+        .navigation .btlogin-popup {
+            width: 130px;
+            height: 50px;
+            background: transparent;
+            border: 2px solid #fff;
+            outline: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 1em;
+            color: #fff;
+            font-weight: 500;
+            margin-left: 20px;
+            transition: .5s;
+        }
+
+        .navigation .btlogin-popup:hover {
+            background-color: #fff;
+            color: #333;
+        }
+
+        .banner {
+            width: 100%;
+            height: 100vh;
+            background: url('../image/yunus-tug-tu6bOG7EM38-unsplash.jpg') no-repeat;
+            background-size: cover;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            color: #fff;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        }
+
+        .banner h1 {
+            font-size: 60px;
+            margin-bottom: 20px;
+        }
+
+        .banner a {
+            display: inline-block;
+            font-size: 1em;
+            background: #ffffff;
+            padding: 10px 20px;
+            text-transform: uppercase;
+            text-decoration: none;
+            font-weight: 500;
+            margin-top: 10px;
+            color: #162938;
+            letter-spacing: 2px;
+            transition: 0.2s;
+        }
+
+        .banner a:hover {
+            letter-spacing: 6px;
+        }
+
+        .content {
+            background-color: rgba(233, 12, 12);
+            color: #fff;
+            padding: 50px 0;
+            text-align: center;
+        }
+
+        .content p {
+            font-size: 1.5em;
+            margin: 20px 0;
+        }
+
+        .camp-info {
+            padding: 50px;
+            text-align: left;
+        }
+
+        .camp-info h2 {
+            color: rgba(233, 12, 12);
+            font-size: 36px;
+            margin-bottom: 20px;
+        }
+
+        .camp-info p {
+            font-size: 18px;
+            margin-bottom: 20px;
+        }
+
+        .camp-info ul {
+            padding-left: 20px;
+            margin-bottom: 20px;
+        }
+
+        .camp-info ul li {
+            margin-bottom: 10px;
+        }
+
+        .footer {
+            background-color: #414141;
+            color: #ffffff;
+            padding: 50px;
+            text-align: center;
+        }
+
+        .footer a {
+            color: #ffffff;
+            text-decoration: none;
+        }
+
+        .footer a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo">
+        <h2>Blood <span>Donation</span> Camp</h2>
+    </div>
+    <nav class="navigation">
+        <a href="#">Home</a>
+        <a href="#">About Us</a>
+        <a href="#">Events</a>
+        <a href="#">Contact</a>
+        <button class="btlogin-popup">Login</button>
+    </nav>
+</header>
+
+<div class="banner">
+    <h1>Welcome to Blood Donation Camp</h1>
+    <a href="#">Donate Now</a>
+</div>
+
+<div class="content">
+    <p>Join us in saving lives by donating blood. Your contribution can make a huge difference!</p>
+</div>
+
+<div class="camp-info">
+    <h2>Blood Donation Camp Details</h2>
+    <p>This blood donation camp aims to collect blood to save lives. Here are the details:</p>
+    <ul>
+        <li><strong>Address:</strong> 123 Main Street, City, State, Country</li>
+        <li><strong>State:</strong> Your State</li>
+        <li><strong>City:</strong> Your City</li>
+        <li><strong>Helpline Number:</strong> +1234567890</li>
+        <li><strong>Date:</strong> DD/MM/YYYY</li>
+        <li><strong>Time:</strong> HH:MM AM/PM - HH:MM AM/PM</li>
+    </ul>
+    <p>Join us in this noble cause and help save lives!</p>
+</div>
+
+<footer class="footer">
+    <p>&copy; 2024 Blood Donation Camp. All Rights Reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
+</footer>
+
+</body>
+</html>

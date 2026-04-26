@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Admin Page</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f3f3f3;
+            margin: 0;
+            padding: 0;
+        }
+
+        .header {
+            background-color: #333;
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .container {
+            max-width: 960px;
+            margin: 20px auto;
+            padding: 20px;
+            background-color: #fff;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+            border-radius: 45px;
+        }
+       
+
+        .welcome-message {
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+    
+        .menu {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 200px;
+        }
+
+        .menu a {
+            display: inline-block;
+            margin: 0 10px;
+            padding: 30px 40px;
+            background-color: #333;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 45px;
+        }
+
+        .menu a:hover {
+            background-color: #6d6b6b;
+        }
+
+        .dashboard {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            grid-gap: 20px;
+        }
+
+        .widget {
+            padding: 20px;
+            background-color: #f9f9f9;
+            border-radius: 4px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        .widget h3 {
+            margin-top: 0;
+            margin-bottom: 10px;
+        }
+
+        .widget p {
+            margin: 0;
+        }
+
+        .footer {
+            background-color: #333;
+            color: #fff;
+            padding: 10px;
+            text-align: center;
+            position: fixed;
+            left: 0;
+            bottom: 0;
+            width: 100%;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1></h1>
+    </div>
+
+    <div class="container">
+        <div class="welcome-message">
+            <h2>Welcome, Admin!</h2>
+        </div>
+
+        <div class="menu">
+            <a href="../bdmsp/write/write.html">Add Blood</a>
+            <a href="../bdmsp/read.php">Bloods</a>
+            <a href="../bdmsp/request/request2.php">Requests</a>
+            <a href="../bdmsp/request/approvereject.php">Request Status</a>
+            <a href="../bdmsp/read2.php">Registerd Users</a>
+        </div>
+
+        <div class="dashboard">
+            <div class="widget">
+                <h3>Add Blood</h3>
+                <p>This option allows you to add new blood information.</p>
+            </div>
+            <div class="widget">
+                <h3>Bloods</h3>
+                <p>This option displays the list of available bloods.</p>
+            </div>
+            <div class="widget">
+                <h3>Requests</h3>
+                <p>This option shows the list of blood requests.</p>
+            </div>
+            <div class="widget">
+                <h3>Request Status</h3>
+                <p>This option provides the status of blood requests.</p>
+            </div>
+            <div class="widget">
+                <h3>Registerd Users</h3>
+                <p>This option provides you see all Registerd users.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        &copy; 2023 Admin Page. All rights reserved.
+    </div>
+    
+    </body>
+    </html>

@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+    <link rel="stylesheet" href="../register/register.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo"><h2> Blood<span> Donation</span></h2>
+        </div>
+        
+        <nav class="navigation">
+            <div class="nav1">      
+                <a href="../user/index.html">HOME</a>
+                <a href="../register/register.html">DONOR REGISTRATION</a>               
+                <a href="../user/search.html">SEARCH BLOOD</a>
+                <a href="../user/about2.html">ABOUT</a>
+                
+            </div>
+            <div>
+                <a href="../login/login.html"><button class="btlogin-popup ">Login</button></a>
+            </div>
+        </nav>
+
+    </header>
+
+     <div class="wrapper">
+        <div class="form-box Register">
+            <h2>Donor Register</h2>
+
+
+            <form action="../backend.php" method="post">
+                <div class="input-box">
+                    <span class="icon"><ion-icon name="person"></ion-icon></span>
+                    <input type="text" required name="person" >
+                    <label>Full Name</label>
+                </div>
+
+                <div class="input-box">
+                    <span class="icon"><ion-icon name="blood-group"></ion-icon></span>
+                    <select name="blood-group">
+                        <option name="blood-group" value="">Blood Group</option>
+                        <option name="blood-group" value="A+">A+</option>
+                        <option name="blood-group" value="A-">A-</option>
+                        <option name="blood-group" value="B+">B+</option>
+                        <option name="blood-group" value="B-">B-</option>
+                        <option name="blood-group" value="AB+">AB+</option>
+                        <option name="blood-group" value="AB-">AB-</option>
+                        <option name="blood-group" value="O+">O+</option>
+                        <option name="blood-group" value="O-">O-</option>
+                      </select>
+                      
+                </div>
+            
+                <div class="input-box">
+                    <span class="icon"><ion-icon name="mail"></ion-icon></span>
+                    <input type="email" name="email" required>
+                    <label>Email</label>
+                </div>
+
+                <div class="input-box">
+                    <span class="icon"><ion-icon name="transgender"></ion-icon></span>
+                    <select name="Gender">
+                        <option value="">Gender </option>
+                        <option value="Male">Male</option>
+                        <option value="Female">Female</option>
+                        <option value="Others">Others</option>
+                       
+                      </select>
+                      
+                </div>
+
+                <div class="input-box">
+                    <span class="icon"><ion-icon name="lock-closed"></ion-icon></span>
+                    <input type="password" name="lock-closed" required>
+                    <label>Password</label>
+                </div>
+
+                <div class="input-box">
+                    <span class="icon"><ion-icon name="lock-closed"></ion-icon> </span>
+                    <input type="password" required>
+                    <label>Confirm Password</label>
+                </div>
+
+                <div class="remeber-forget">
+                    <label><input type="checkbox">
+                    agree to the terms & conditions</label>
+                
+                </div>
+                <button type="submit" class="btn">Register</button>
+                <div class="login-register">
+                    <p>Already have an account? <a href="../login/login.html" class="register-link">Login</a></p>
+                </div>
+            </form>
+        </div>
+     </div>
+
+
+
+     <script src="script.js"></script>
+     <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+     <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+</body>
+</html>
+
+
+<style>
+    body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: url(../image/markus-spiske-I-0OS5iRp0Q-unsplash.jpg) no-repeat;
+    background-size: cover;
+    background-position: center;
+    backdrop-filter: blur(8px);
+
+}
+</style>
